@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: saju-2027 freemium-tarot 2026-12-17 -->
+<!-- build: saju-2027 freemium-tarot 2026-12-21 paid-links -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -242,6 +242,8 @@
             box-shadow:0 8px 22px rgba(232,200,125,.2),inset 0 1px 0 rgba(255,255,255,.55)}
   .btn.ghost{border:1px solid rgba(232,200,125,.44);color:#f0e2c4;background:rgba(232,200,125,.07)}
   .btn:active{transform:translateY(1px)}
+  .cta-note{font-size:10.6px;color:var(--mut);line-height:1.7;margin:11px 2px 0;text-align:center}
+  .cta-sub{font-size:10.5px;color:var(--gold);letter-spacing:.04em;text-align:center;margin:12px 0 0}
 
   /* ---------- 하단 ---------- */
   .outro{padding:26px 20px 44px;text-align:center}
@@ -249,7 +251,8 @@
   .outro .q{font-size:18px;line-height:1.55;color:#f6efdd;margin-bottom:10px}
   .outro .ctas{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px}
   .outro .cta2{font-size:11px;color:var(--txt2);border:1px solid var(--line2);
-               background:rgba(255,255,255,.03);border-radius:99px;padding:7px 14px}
+               background:rgba(255,255,255,.03);border-radius:99px;padding:7px 14px;
+               text-decoration:none;display:inline-block}
   .legal{font-size:10px;color:var(--mut);line-height:1.85;text-align:left;
          background:rgba(255,255,255,.025);border:1px solid rgba(196,155,255,.13);border-radius:12px;padding:13px 14px}
   .legal b{color:var(--txt2)}
@@ -408,8 +411,12 @@
       </div>
 
       <div class="lockcta">
-        <p class="cta-lead">월별 흐름과 재물·연애·개운법 전체 리포트는 카톡 1:1 상담(또는 크몽) 신청 시 맞춤으로 보내드려요.</p>
-        <a class="btn gold" href="http://pf.kakao.com/_FxbxdDX/chat" target="_blank" rel="noopener">💬 카톡 1:1 상세 사주풀이 신청하기</a>
+        <p class="cta-lead">월별 흐름과 재물·연애·개운법 전체 리포트는<br>아래에서 바로 결제하거나 카톡 1:1로 신청할 수 있어요.</p>
+        <a class="btn gold" href="https://crabburger.gumroad.com/l/2027-saju-report" target="_blank" rel="noopener">🔮 Gumroad에서 상세 리포트 받기 · $6.99</a>
+        <a class="btn gold" href="https://chippeu9.itch.io/2027-saju-report" target="_blank" rel="noopener">🔮 itch.io에서 상세 리포트 받기 · $6.99</a>
+        <p class="cta-note">결제 후 생년월일(양/음력)·태어난 시간·성별을 카톡 1:1 또는 이메일로 보내주시면<br>만세력 기준 1:1 맞춤 리포트를 1~2일 이내 PDF로 제작해 보내드려요.</p>
+        <p class="cta-sub">— 또는 —</p>
+        <a class="btn ghost" href="http://pf.kakao.com/_FxbxdDX/chat" target="_blank" rel="noopener">💬 카톡 1:1 상세 사주풀이 신청하기</a>
         <a class="btn ghost" href="https://pf.kakao.com/_FxbxdDX" target="_blank" rel="noopener">📌 치쁘 사주 채널 소식·안내 보기</a>
       </div>
     </div>
@@ -422,8 +429,9 @@
       </svg>
       <div class="q serif" id="outro-q">2027년, 좋은 흐름만 남기세요</div>
       <div class="ctas">
-        <span class="cta2">크몽 · 치쁘스튜디오</span>
-        <span class="cta2">카카오톡 채널 · 치쁘 사주</span>
+        <a class="cta2" href="https://crabburger.gumroad.com/l/2027-saju-report" target="_blank" rel="noopener">Gumroad · 상세 사주 리포트</a>
+        <a class="cta2" href="https://chippeu9.itch.io/2027-saju-report" target="_blank" rel="noopener">itch.io · 상세 사주 리포트</a>
+        <a class="cta2" href="https://pf.kakao.com/_FxbxdDX" target="_blank" rel="noopener">카카오톡 채널 · 치쁘 사주</a>
       </div>
       <div class="legal" id="legal"></div>
       <div class="foot">치쁘스튜디오 · CHIPPEU STUDIO</div>
@@ -1091,7 +1099,7 @@ window.__TERM_RANGE__ = ["1938-01-06 08:31", "2031-02-04 09:57"];
   }
 
   function legalHTML() {
-    return '<div><b>무료 맛보기</b> · 사주 원국과 오행 분포, 해당 연도 총운 요약까지 무료로 봅니다. 월별 흐름·재물·직업·연애·대인·개운법의 상세 풀이는 카카오톡 채널 「치쁘 사주」 1:1 상담(또는 크몽 \'치쁘스튜디오\')에서 신청하시면 맞춤 리포트로 보내드립니다.</div>' +
+    return '<div><b>무료 맛보기</b> · 사주 원국과 오행 분포, 해당 연도 총운 요약까지 무료로 봅니다. 월별 흐름·재물·직업·연애·대인·개운법의 상세 풀이는 아래에서 바로 구매(Gumroad · itch.io, $6.99)하거나 카카오톡 채널 「치쁘 사주」 1:1 상담(또는 크몽 \'치쁘스튜디오\')으로 신청하시면 맞춤 리포트로 보내드립니다.</div>' +
       '<div><b>기준</b> · 양력(그레고리력) 생년월일, 한국표준시(KST). 년·월의 경계는 입춘과 12절의 절입 시각으로 판정하며, 절입 시각은 1분 단위까지 반영합니다.</div>' +
       '<div><b>야자시</b> · 23:00~24:00 출생은 야자시설에 따라 당일 일주로 계산했습니다. 일주를 다음날로 보는 유파에서는 시주와 일주가 달라질 수 있습니다.</div>' +
       '<div><b>참고</b> · 운세는 전통 명리학의 해석을 정리한 참고 자료로, 미래를 확정하거나 결과를 보장하지 않습니다. 의료·법률·투자 판단의 근거로 사용할 수 없습니다.</div>' +
